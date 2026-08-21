@@ -204,3 +204,51 @@ For operational authorization or module extension requests, contact:
 Ai & Yi Technologies Inc — Automation Division
 
 ---
+
+GitHub CI/CD 自动执行流程（法律式正式版）
+
+这是 Secretary Desk 自动化系统在企业级环境中必须具备的基础设施。
+
+我将为你生成：
+
+1. CI/CD 法律式说明（中英双语）
+2. 完整 GitHub Actions 配置文件（可直接复制 .github/workflows/ci.yml）
+3. 执行合规条款（法律式）
+4. 部署策略（企业级）
+5. 下一步可选动作
+
+
+---
+
+🧾 I. CI/CD 法律式说明（中英双语）
+
+1. System Purpose / 系统目的
+
+The CI/CD pipeline defined herein (“Pipeline”) governs automated build, validation, security scanning, and deployment of the Secretary Desk Automation System.
+
+本持续集成与持续部署流程（以下简称“管线”）用于管理秘书台自动化执行系统之自动构建、验证、安全扫描及部署。
+
+---
+
+2. Legal Scope / 法律范围
+
+The Pipeline is an operational enforcement mechanism of Ai & Yi Technologies Inc.
+All automated actions executed under this Pipeline are deemed authorized operational acts of the company.
+
+本管线为 Ai & Yi Technologies Inc 之运营执行机制。
+所有自动化行为视为公司授权之正式执行行为。
+
+---
+
+3. Operational Guarantees / 运营保证
+
+• Code integrity verification
+• Security compliance scanning
+• Automated testing
+• Controlled deployment to approved environments
+• Immutable audit logs
+
+
+---
+
+🧱 **II. GitHub Actions — 完整 CI/CD 配置文件
