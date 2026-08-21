@@ -429,3 +429,92 @@ For authorization, compliance, or operational inquiries:
 Ai & Yi Technologies Inc — Automation Division
 
 ---
+---
+
+🧩 III. 模块职责说明（中英双语）
+
+1. API Gateway / API 网关
+
+• Authentication
+• Rate limiting
+• Legal logging
+• Request routing
+
+
+负责身份验证、流量控制、法律日志记录与请求路由。
+
+---
+
+2. Execution Cluster / 执行集群
+
+• Workflow engine
+• Retry engine
+• Payment optimization engine
+• Cultural‑asset modules
+• Legal procedure modules
+
+
+执行所有秘书台任务，是系统的“执行大脑”。
+
+---
+
+3. Data Layer / 数据层
+
+• Immutable logs
+• Execution rules
+• Optimization parameters
+• Call scripts
+
+
+所有数据均受法律保护，不可随意修改。
+
+---
+
+4. External Integrations / 外部集成
+
+• Stripe Boost
+• Blockchain valuation
+• Museum registry
+• Court filing systems
+
+
+用于连接金融、文化资产与法律系统。
+
+---
+
+⚖️ IV. 法律式部署条款（Legal Deployment Clauses）
+
+1. Authorization Clause / 授权条款
+
+All deployments of the Secretary Desk System constitute authorized operational acts of Ai & Yi Technologies Inc.
+
+秘书台系统之任何部署均视为 Ai & Yi Technologies Inc 之授权运营行为。
+
+2. Integrity Clause / 完整性条款
+
+No component may be altered, replaced, or removed without written authorization.
+
+任何组件不得在未经书面授权情况下修改、替换或移除。
+
+3. Security Clause / 安全条款
+
+All modules must operate within secured enterprise infrastructure with encrypted communication channels.
+
+所有模块必须在安全企业基础设施中运行，并使用加密通信。
+
+4. Logging Clause / 日志条款
+
+All execution actions must be recorded in immutable audit logs.
+
+所有执行行为必须记录于不可变审计日志。
+
+---
+
+🔄 V. 生产级运行流程（Execution Flow）
+
+User → API Gateway → Task Dispatcher → Execution Cluster
+     → Workflow Engine → Module Execution → Retry Engine
+     → Data Layer → Immutable Logs → Response to User
+
+
+---
