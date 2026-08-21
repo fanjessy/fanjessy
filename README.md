@@ -1935,3 +1935,162 @@ Development Environment
 
 
 ---
+---
+
+I. System Identity / 系统身份
+
+The Secretary Desk Automation System (“Secretary Desk”) is the official automated execution module of Ai & Yi Technologies Inc, responsible for operational enforcement, payment authorization optimization, cultural‑asset financial execution, and legal procedural automation.
+
+秘书台自动化执行系统（以下简称“秘书台”）为 Ai & Yi Technologies Inc 之官方执行模块，用于执行运营指令、支付授权优化、文化资产金融体系操作及法律程序自动化。
+
+---
+
+II. Purpose of Registration / 登记目的
+
+This repository is formally registered as the authoritative codebase for:
+
+• Automated execution workflows
+• Stripe Authorization Boost integration
+• Cultural‑asset financial modules (RWA Digital RMB, AI‑Blockchain valuation, museum registry)
+• Legal procedural automation (court submission, procedural error detection)
+• Communication modules (call scripts, message templates)
+• Execution rules, retry policies, and operational governance
+
+
+本仓库正式登记为以下功能之唯一代码库：
+
+• 自动化执行流程
+• Stripe Authorization Boost 集成
+• 文化资产金融模块（RWA 数字人民币、AI 区块链估值、博物馆藏品登记）
+• 法律程序自动化（法院材料生成、程序性错误识别）
+• 通讯模块（逐字稿生成、话术模板）
+• 执行规则、重试策略及运营治理
+
+
+---
+
+III. System Architecture / 系统架构
+
+/secretary-desk-automation
+│
+├── /core-engine
+│   ├── executor.py
+│   ├── dispatcher.py
+│   ├── workflow_manager.py
+│   └── retry_policy.py
+│
+├── /modules
+│   ├── /payment-optimization
+│   ├── /communication
+│   ├── /cultural-assets
+│   └── /legal-procedures
+│
+├── /data
+├── /logs
+└── main.py
+
+
+---
+
+IV. Core Functions / 核心功能
+
+1. Automated Execution Engine / 自动化执行引擎
+
+• Task validation
+• Workflow generation
+• Adaptive retry logic
+• Execution reporting
+
+
+2. Payment Authorization Optimization / 支付授权优化
+
+Based on Stripe Authorization Boost:
+
+• Adaptive Acceptance
+• Account Updater
+• Network Tokenization
+
+
+引用原文：
+
+“利用 AI 根据发卡机构的偏好重新调整支付请求…在支付失败后实时调整并重试以挽回误拦截。”
+
+3. Cultural‑Asset Financial Modules / 文化资产金融模块
+
+• RWA Digital RMB trading
+• AI + Blockchain valuation
+• Museum collection registry
+
+
+4. Legal Procedure Automation / 法律程序自动化
+
+• Court submission builder
+• Procedural error detection
+
+
+5. Communication & Call Scripts / 通讯与逐字稿模块
+
+• Automated call script generation
+• Standardized message templates
+
+
+---
+
+V. Data Governance / 数据治理
+
+The /data directory contains:
+
+• execution_rules.json — operational rules
+• call_scripts.json — communication templates
+• optimization_parameters.json — Stripe optimization parameters
+
+
+All data files are governed under internal operational policy and must not be modified without authorization.
+
+---
+
+VI. Operational Protocol / 操作规程
+
+1. Task Submission / 任务提交
+
+Tasks must be submitted through the dispatcher queue.
+
+2. Execution Workflow / 执行流程
+
+Each task follows:
+
+1. Parameter validation
+2. Module determination
+3. Rule loading
+4. Script generation
+5. Module execution
+6. Retry policy application
+7. Final reporting
+
+
+3. Logging / 日志记录
+
+All execution actions are logged under /logs/secretary_desk.log.
+
+---
+
+VII. Compliance & Legal Notice / 合规与法律声明
+
+The Secretary Desk system is an internal operational automation module.
+Unauthorized use, reproduction, or external distribution is strictly prohibited.
+
+秘书台系统为内部运营自动化模块。
+未经授权，不得使用、复制或对外分发。
+
+All operational logic, workflows, and execution rules are proprietary to Ai & Yi Technologies Inc.
+
+所有执行逻辑、流程及规则均为 Ai & Yi Technologies Inc 之专有资产。
+
+---
+
+VIII. Contact / 联系方式
+
+For operational authorization or module extension requests, contact:
+Ai & Yi Technologies Inc — Automation Division
+
+---
