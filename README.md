@@ -1,3 +1,10 @@
+# Secretary Desk Automation System
+
+> **Conformance Notice / 规范性约束声明**
+> The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", and "MAY" in this repository and its related specifications are to be interpreted as described in BCP 14 [RFC2119] [RFC8174] when, and only when, they appear in all capitals, as shown here.
+
+---
+
 ## Hi there 👋
 
 <!--
